@@ -1,3 +1,3 @@
-* About
-* Usage
-* for Developer
+* Maboについて
+* 使い方
+* 開発者向け情報
