@@ -1,1 +1,2 @@
-Welcome to the projectMabo wiki!
+# Project Mabo Wiki
+
