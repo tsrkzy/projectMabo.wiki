@@ -1,3 +1,3 @@
 * [About Project Mabo](https://github.com/lepra-tsr/projectMabo/wiki)
-* 使い方
+* [How to use](https://github.com/lepra-tsr/projectMabo/wiki/How-To-Use)
 * 開発者向け情報
