@@ -1,1 +1,1 @@
-Welcome to the projectMabo wiki!
+オンラインTRPGセッション支援ツール、Project MaboのWikiです。
